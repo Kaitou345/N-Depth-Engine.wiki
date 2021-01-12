@@ -6,9 +6,8 @@ There are 3 log levels
 3. Info
 
 These are all macro based. Here's an example
-`
-    ND_ERROR("There's an error at {0}",LineNumber); 
-    ND_WARN("Some textures are missing");
-    ND_INFO("Here is a debug line");
 
-`
+`    ND_ERROR("There's an error at {0}",LineNumber); `
+    `ND_WARN("Some textures are missing");`
+    `ND_INFO("Here is a debug line");`
+
